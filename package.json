@@ -27,7 +27,7 @@
     }
   },
   "devDependencies": {
-    "@krosoft/tooling-eslint": "^0.0.39",
+    "@krosoft/tooling-eslint": "^0.0.40",
     "@krosoft/tooling-prettier": "^0.0.23",
     "@krosoft/tooling-tsconfig": "^0.0.7",
     "prettier": "^3.10.2",
